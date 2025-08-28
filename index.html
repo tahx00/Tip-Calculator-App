@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <div class="logoholder"><img src="./images/logo.svg" alt=""></div>
+
+  <div class="maincontainer">
+    <div class="clc">
+      <!-- Bill -->
+      <div class="bill">
+        <span>Bill</span>
+        <div class="inpuut">
+          <div class="picholder"><img src="./images/icon-dollar.svg" alt=""></div>
+          <input type="text" id="billInsertion" placeholder="0" inputmode="decimal" pattern="[0-9]*"
+            oninput="this.value=this.value.replace(/[^0-9.]/g,'')">
+        </div>
+      </div>
+
+      <!-- Tip Percentage -->
+      <div class="tipp">
+        <span>Select tip %</span>
+        <div class="tipcontainer">
+          <div class="tip t5">5%</div>
+          <div class="tip t10">10%</div>
+          <div class="tip t15">15%</div>
+          <div class="tip t25">25%</div>
+          <div class="tip t50">50%</div>
+          <div class="tip Custem">Custem</div>
+        </div>
+      </div>
+
+      <!-- Number of People -->
+      <div class="num">
+        <span>Number of People</span>
+        <div class="inpuut">
+          <div class="picholderr"><img src="./images/icon-person.svg"></div>
+          <input type="text" id="amountpeple" placeholder="1" inputmode="decimal" pattern="[0-9]*"
+            oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+        </div>
+      </div>
+    </div>
+
+    <!-- Display Result -->
+    <div class="display">
+      <div class="tipamount">
+        <div class="writingpart">
+          Tip Amount <br><span>/ person</span>
+        </div>
+        <div class="amountnumber"><span id="tipAmountResult">$0.00</span></div>
+      </div>
+
+      <div class="total">
+        <div class="writingpart">
+          Total <br><span>/ person</span>
+        </div>
+        <div class="amountnumber"><span id="totalAmountResult">$0.00</span></div>
+      </div>
+
+      <div class="reset" id="resetButton">Reset</div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

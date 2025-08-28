@@ -1,0 +1,205 @@
+body{
+    min-height:100vh;
+    background-color: #c5e4e7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+*{
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.maincontainer{
+    position: absolute;
+    background-color: #ffff;
+    height: fit-content;
+    width: 70%;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    padding: 10px;
+
+}
+.logoholder{
+margin-top: 20px;
+margin-bottom: 10px;
+position: relative;
+top: -240px;
+}
+.clc{
+height: 100%;
+width: 100%;
+display: flex;
+align-items: center;
+flex-direction: column;
+gap: 20px;
+}
+.bill{
+
+width: 100%;
+margin-top: 10px;
+padding: 7px 20px 7px 17px;
+display: flex;
+justify-content: center;
+flex-direction: column;
+gap: 3px;
+}
+.bill span ,.num span {
+    color: #8c9899;
+}
+.inpuut{
+    overflow: hidden;
+    border: 1.5px solid transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.picholder{
+background-color: #f3f8fb;
+    display: flex;
+    justify-content: center;
+height:33px ;
+padding: 6px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+input{
+
+    outline: none;
+        color: #8c9899;
+    background-color: #f3f8fb;
+    border: none;
+    height: 33px;
+    width: 100%;
+    font-size: 16px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+cursor:initial;
+text-align: right;
+padding-right: 10px;
+}
+.tipp{
+width: 100%;
+padding: 7px 20px 7px 17px;
+font-size: 1rem;
+    color: #8c9899;
+}
+.tipcontainer{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.5vw;
+    row-gap: 1.5vh;
+    margin-top: 1.3vh;
+}
+.tip{
+    background-color: #00474b;
+    padding: 7px;
+    text-align: center;
+    color: white;
+    border-radius: 4px;
+}
+.Custem{
+    background-color: #f3f8fb;
+    font-size: medium;
+    color: #648181;
+    
+}
+.num{
+
+width: 100%;
+padding: 7px;
+padding: 7px 20px 7px 17px;
+margin-bottom:20px;
+}
+
+
+.display{
+background-color: #00474b;
+height: 313.233px;
+width: 100%;
+border-radius: 13px;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 10px;
+gap: 20px;
+padding-bottom: 20px;
+}
+.tipamount{
+height: 60px;
+width: 100%;
+padding: 5px 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 30px;
+}
+.total{
+height: 60px;
+width: 100%;
+padding: 5px 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.reset{
+
+    border-radius: 5px;
+height: 45px;
+margin-top: 60px;
+width: 78%;
+padding: 5px 10px;
+background-color: #29bca9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+font-size: 18px;
+align-items: center;
+}
+.writingpart{
+    font-size: 17px;
+    color: #b8d7da;
+}
+.writingpart span{
+    margin-top: 10px;
+    color: #3a7276;
+    font-size: 12px;
+}
+.amountnumber{
+    font-size: 28px;
+    color: #29bca9;
+    letter-spacing: -1px;
+}
+
+
+
+.reset:hover{
+    background-color: #9fe8df;
+    cursor: pointer;
+}
+.picholderr{
+background-color: #f3f8fb;
+    display: flex;
+    justify-content: center;
+height:33px ;
+padding: 8px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+
+.tip:hover{
+    background-color: #9fe8df;
+    color:#00474b ;
+    cursor: pointer;
+
+}
+.inpuut:focus-within{
+    background-color: #98e2d9;
+    border-radius: 3px;
+}
